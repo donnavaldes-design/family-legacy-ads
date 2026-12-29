@@ -24,6 +24,7 @@ Picture sizes: `<tag>.webp` 1400x1045, `-sm` 800x597, `-after` 1200x896, `-after
 
 - **`tag`, `name` and `path`.** The Back Office matches leads and results to an ad by its tag, and the ads link to the path.
 - **The quiz step names and their order:** guess, reveal, who, funeral, set_aside, bill, age, name, contact. The Back Office reports on them.
+- **`assets/ads/track.js` and the `hyros-ignore` class on every form field.** Without that class, Hyros reads what people type before they agree to anything. Give it to any new field too.
 - **The consent wording** next to the checkbox, and "Ad for life insurance" at the top.
 
 ## Rules for the words
