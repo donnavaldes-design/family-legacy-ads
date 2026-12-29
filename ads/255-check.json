@@ -1,0 +1,106 @@
+{
+ "path": "255-check",
+ "order": 3,
+ "name": "The $255 Check",
+ "tag": "the-255-check",
+ "colors": {
+  "ink": "#2B211C",
+  "soft": "#655A50",
+  "slip": "#F6F1E4",
+  "paper": "#EFEAE1",
+  "dent": "#D8CFC2",
+  "cold": "#566777",
+  "cold2": "#5C5F68",
+  "warm": "#7A5226",
+  "warm2": "#5E3D1C",
+  "blue": "#2F7299",
+  "bluewash": "#E1EFF6",
+  "plum": "#6B2C39",
+  "gold": "#D9A02E",
+  "accent": "#F0B740",
+  "accent2": "#B67C17"
+ },
+ "title": "Does Social Security Pay for a Funeral? The $255 Answer",
+ "description": "No. Social Security may pay $255, one time, and many families don’t qualify. A funeral with burial runs about $8,300. See what your family would have left to pay.",
+ "share_title": "$255 won’t pay for a funeral",
+ "headline": "$255 won’t pay for a funeral",
+ "sub": "See what’s left for your family to pay.",
+ "alt": "Clay cartoon of a daughter holding a $255 slip next to a towering funeral bill",
+ "bill_heading": "Here’s what $255 leaves behind",
+ "button": "See what’s left to pay",
+ "said": "the one about the $255 check.",
+ "about": [
+  "Social Security lump-sum death payment",
+  "Funeral costs",
+  "Final expense insurance"
+ ],
+ "sections": [
+  {
+   "type": "answer",
+   "heading": "Does Social Security pay for a funeral?",
+   "lead": "<b>No.</b> Social Security doesn’t pay for funerals. It may send one payment of $255 after someone dies, and only to a husband, a wife or certain children.",
+   "yes": [
+    "Who may get the $255",
+    [
+     "A husband or wife",
+     "If there isn’t one, a child 17 or younger",
+     "A child 18 or 19 who is still in high school full time",
+     "A child of any age whose disability began at 21 or younger"
+    ]
+   ],
+   "no": [
+    "Who usually doesn’t",
+    [
+     "Most grown sons and daughters",
+     "Brothers and sisters",
+     "Friends, even if they paid for the funeral"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "heading": "How much does a funeral cost?",
+   "lead": "A funeral with a viewing and burial has a national median cost of $8,300. With cremation, it’s $6,280. The cemetery plot, headstone and flowers are extra.",
+   "rows": [
+    [
+     "Social Security",
+     "$255",
+     3.07
+    ],
+    [
+     "Funeral with cremation",
+     "$6,280",
+     75.7
+    ],
+    [
+     "Funeral with burial",
+     "$8,300",
+     100
+    ]
+   ]
+  }
+ ],
+ "fix": {
+  "heading": "It’s not too late to fix it",
+  "alt": "The daughter and her dad smiling over coffee, a gold acorn on the table between them"
+ },
+ "faq": [
+  [
+   "Who gets the $255 death benefit from Social Security?",
+   "A husband or wife may get it. If there isn’t one, it may go to a child who is 17 or younger, 18 or 19 and in high school full time, or any age with a disability that began at 21 or younger."
+  ],
+  [
+   "Can I get the $255 when my mom or dad dies?",
+   "Usually not, if you’re a grown child without a disability that began at 21 or younger. If your other parent is still living, they may qualify."
+  ],
+  [
+   "How do you apply for the $255?",
+   "Apply on ssa.gov or call Social Security at 1-800-772-1213. You must apply within 2 years of the death."
+  ],
+  [
+   "Does Social Security pay for cremation?",
+   "No. The same $255 payment is all there is, whether the family chooses burial or cremation."
+  ]
+ ],
+ "sources": "Sources: <a href=\"https://www.ssa.gov/personal-record/when-someone-dies/lump-sum-death-payment\" target=\"_blank\" rel=\"noopener\">Social Security Administration, lump-sum death payment</a>. National Funeral Directors Association, 2023 General Price List Study: national medians with a viewing, before cemetery costs. Checked December 29, 2026."
+}

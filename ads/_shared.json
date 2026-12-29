@@ -1,0 +1,26 @@
+{
+ "fix": [
+  "Final expense is a small kind of whole life insurance. You pay each month. When you pass away, it pays money to the person you pick, to help with the funeral.",
+  "Many plans have no medical exam, only health questions. If you have health problems, there may still be a plan for you."
+ ],
+ "bill_line": "Final expense life insurance is made to help with this.",
+ "bill_button": "See what could help",
+ "faq": [
+  [
+   "What is final expense insurance?",
+   "It’s a small whole life insurance policy, also called burial insurance or funeral insurance. The person you pick gets the money and can use it for the funeral or other bills."
+  ],
+  [
+   "How much does final expense insurance cost?",
+   "It depends on age, health, tobacco use, state and how much coverage you choose. Your quote is free, and you don’t have to buy anything."
+  ],
+  [
+   "Do I need a medical exam?",
+   "Usually not. Most plans ask health questions instead, and your answers decide which plans you can get."
+  ],
+  [
+   "Does the full amount pay right away?",
+   "Some plans do. Others pay less if you die from natural causes in the first two years. Ask the agent which kind you’re being shown."
+  ]
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "cleanUrls": true,
+  "headers": [{"source": "/(.*)", "headers": [
+    {"key": "X-Content-Type-Options", "value": "nosniff"},
+    {"key": "Referrer-Policy", "value": "strict-origin-when-cross-origin"},
+    {"key": "X-Frame-Options", "value": "SAMEORIGIN"}]}],
+  "rewrites": [
+    {"source": "/assets/pixel.js", "destination": "https://startafamilylegacy.com/assets/pixel.js"},
+    {"source": "/assets/app-512.png", "destination": "https://startafamilylegacy.com/assets/app-512.png"},
+    {"source": "/privacy", "destination": "https://startafamilylegacy.com/privacy"},
+    {"source": "/terms", "destination": "https://startafamilylegacy.com/terms"},
+    {"source": "/sms-terms", "destination": "https://startafamilylegacy.com/sms-terms"},
+    {"source": "/blog/family-legacy-binder/family-legacy-binder.pdf", "destination": "https://startafamilylegacy.com/blog/family-legacy-binder/family-legacy-binder.pdf"}
+  ]
+}
