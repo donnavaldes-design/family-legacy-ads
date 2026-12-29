@@ -1,0 +1,109 @@
+{
+ "path": "behind-the-glass",
+ "order": 14,
+ "name": "Money Behind the Glass",
+ "tag": "money-behind-the-glass",
+ "colors": {
+  "ink": "#2B211C",
+  "soft": "#655A50",
+  "slip": "#F6F1E4",
+  "paper": "#EFEAE1",
+  "dent": "#D8CFC2",
+  "cold": "#566777",
+  "cold2": "#5C5F68",
+  "warm": "#7A5226",
+  "warm2": "#5E3D1C",
+  "blue": "#2F7299",
+  "bluewash": "#E1EFF6",
+  "plum": "#6B2C39",
+  "gold": "#D9A02E",
+  "accent": "#F0B740",
+  "accent2": "#B67C17"
+ },
+ "title": "Can You Use a Parent’s Bank Account to Pay for the Funeral?",
+ "description": "Sometimes. Money in one name can be stuck until a court says who gets it. See which accounts are quicker and what to ask your bank now.",
+ "headline": "The money was there. He couldn’t touch it.",
+ "sub": "See what your family would need right away.",
+ "alt": "Clay cartoon of a son with his hands on a giant glass jar of coins that is padlocked shut",
+ "bill_heading": "Here’s what can’t wait on the bank",
+ "button": "See what we’d need",
+ "said": "the one about the money behind the glass.",
+ "about": [
+  "Bank accounts after death",
+  "Probate",
+  "Final expense insurance"
+ ],
+ "sections": [
+  {
+   "type": "answer",
+   "heading": "Can you use a parent’s bank account to pay for the funeral?",
+   "lead": "<b>Sometimes. It depends on whose names are on the account.</b> Money in one name alone usually has to go through a court first, and that can take months.",
+   "yes": [
+    "Often quicker",
+    [
+     "A shared account, for the other owner",
+     "An account that names who gets it",
+     "Life insurance, for the person named"
+    ]
+   ],
+   "no": [
+    "Often slower",
+    [
+     "An account in one name only",
+     "An account with no one named to get it",
+     "Anything the family disagrees about"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "What can you do now?",
+   "lead": "Keep saving. Then make sure someone can get to it.",
+   "items": [
+    [
+     "Ask whose names are on the account",
+     "Your parent can check with the bank."
+    ],
+    [
+     "Ask about naming someone",
+     "Many banks let you name who gets the money. It’s often called “payable on death.”"
+    ],
+    [
+     "Ask what the bank will need",
+     "Often it’s ID and a death certificate."
+    ],
+    [
+     "Write it down",
+     "Keep a list of banks and accounts where the family can find it."
+    ]
+   ]
+  }
+ ],
+ "fix": {
+  "heading": "Leave something they can reach",
+  "alt": "The son smiling at a gold acorn in his hands, next to the jar of coins",
+  "text": [
+   "Final expense is a small kind of whole life insurance. You pay each month. When you pass away, it pays money to the person you pick, to help with the funeral.",
+   "That money goes to the person you pick. It usually doesn’t have to wait on a court."
+  ]
+ },
+ "faq": [
+  [
+   "What happens to a bank account when someone dies?",
+   "If it was shared, it often goes to the other owner. If it names someone, that person can claim it. If it’s in one name with no one named, it usually goes through court."
+  ],
+  [
+   "What does payable on death mean?",
+   "It means the owner named a person to get the money. That person can usually claim it with ID and a death certificate."
+  ],
+  [
+   "Is there a faster way for small amounts?",
+   "Many states have a simpler process when the amount is small. Ask the bank or the local probate court what the limit is."
+  ],
+  [
+   "Does life insurance go through court too?",
+   "Usually not, when a living person is named to get it. The company pays that person after the claim is approved."
+  ]
+ ],
+ "sources": "Sources: <a href=\"https://www.alllaw.com/articles/nolo/wills-trusts/bank-account-funds-estate.html\" target=\"_blank\" rel=\"noopener\">AllLaw, bank accounts after a death</a>. National Funeral Directors Association, 2023 General Price List Study: national medians with a viewing, before cemetery costs. Checked December 29, 2026."
+}

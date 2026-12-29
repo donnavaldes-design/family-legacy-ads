@@ -1,0 +1,109 @@
+{
+ "path": "locked-door",
+ "order": 6,
+ "name": "One Locked Door",
+ "tag": "one-locked-door",
+ "colors": {
+  "ink": "#33222A",
+  "soft": "#5B5A62",
+  "slip": "#F4F4F1",
+  "paper": "#E8EDF0",
+  "dent": "#CDD4D9",
+  "cold": "#49667F",
+  "cold2": "#3E5468",
+  "warm": "#7A5226",
+  "warm2": "#5E3D1C",
+  "blue": "#2F7299",
+  "bluewash": "#E1EFF6",
+  "plum": "#6B2C39",
+  "gold": "#D9A02E",
+  "accent": "#F0B740",
+  "accent2": "#B67C17"
+ },
+ "title": "Turned Down for Life Insurance? What to Try Next",
+ "description": "One no isn’t every company’s answer. Each has its own health rules. See what other plans may be open and how the first two years can work.",
+ "headline": "One no isn’t the whole hallway",
+ "sub": "See what your family would need covered.",
+ "alt": "Cartoon of a daughter holding her mother in a long gray hallway, next to a door with a padlock",
+ "bill_heading": "Here’s what your family would still face",
+ "button": "See what we’d need covered",
+ "said": "the one about the locked door and the long hallway.",
+ "about": [
+  "Life insurance denial",
+  "Guaranteed issue life insurance",
+  "Final expense insurance"
+ ],
+ "sections": [
+  {
+   "type": "answer",
+   "heading": "One company said no. Now what?",
+   "lead": "<b>Try another kind of plan or another company.</b> Each one has its own rules about health, so a no from one isn’t a no from all of them.",
+   "yes": [
+    "Plans that ask about health",
+    [
+     "No medical exam for many of them",
+     "Your answers decide if you qualify",
+     "May pay the full amount from the start"
+    ]
+   ],
+   "no": [
+    "Plans that don’t ask",
+    [
+     "No health questions",
+     "They often cost more for the same amount",
+     "They often won’t pay the full amount in the first two years"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "What should you do after a no?",
+   "lead": "A few minutes of homework can open the next door.",
+   "items": [
+    [
+     "Find out why",
+     "Ask the company for the reason. It may be one health answer or one medicine."
+    ],
+    [
+     "Write down the facts",
+     "List health conditions, medicines and dates. The next company will ask."
+    ],
+    [
+     "Ask someone who checks more than one company",
+     "A licensed agent can look for one whose rules fit better."
+    ],
+    [
+     "Ask about the first two years",
+     "Know what the plan pays if someone passes away early."
+    ]
+   ]
+  }
+ ],
+ "fix": {
+  "heading": "There may be another door",
+  "alt": "A licensed agent holding out a gold acorn to the mother and daughter in the same hallway, now lit up",
+  "text": [
+   "Final expense is a small kind of whole life insurance. You pay each month. When you pass away, it pays money to the person you pick, to help with the funeral.",
+   "Many plans have no medical exam, only health questions. If a plan doesn’t ask about your health, it often won’t pay the full amount in the first two years."
+  ]
+ },
+ "faq": [
+  [
+   "Can you get life insurance with health problems?",
+   "Often, yes. It depends on the condition, your age, your state and the company. Some plans ask only a few health questions, and some ask none."
+  ],
+  [
+   "What is guaranteed issue life insurance?",
+   "It’s a plan with no health questions and no exam. It costs more for the same amount, and there is a waiting period before the full amount is paid."
+  ],
+  [
+   "What happens if you pass away in the first two years?",
+   "With many no-question plans, a death from natural causes in that time pays back some or all of what was paid in, not the full amount. Accidents are often covered in full. Check the policy."
+  ],
+  [
+   "Should I leave a health problem off the form?",
+   "No. A wrong answer can lead the company to refuse to pay later. Tell the truth and let the agent look for a company that fits."
+  ]
+ ],
+ "sources": "Sources: <a href=\"https://www.nerdwallet.com/article/insurance/guaranteed-issue-life-insurance\" target=\"_blank\" rel=\"noopener\">NerdWallet, guaranteed issue life insurance</a>. National Funeral Directors Association, 2023 General Price List Study: national medians with a viewing, before cemetery costs. Checked December 29, 2026."
+}

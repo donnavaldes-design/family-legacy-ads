@@ -1,0 +1,105 @@
+{
+ "path": "group-chat",
+ "order": 2,
+ "name": "The Quiet Group Chat",
+ "tag": "the-quiet-group-chat",
+ "colors": {
+  "ink": "#33222A",
+  "soft": "#5B5A62",
+  "slip": "#F4F4F1",
+  "paper": "#E8EDF0",
+  "dent": "#CDD4D9",
+  "cold": "#26364A",
+  "cold2": "#1E2A3A",
+  "warm": "#7A5226",
+  "warm2": "#5E3D1C",
+  "blue": "#2F7299",
+  "bluewash": "#E1EFF6",
+  "plum": "#6B2C39",
+  "gold": "#D9A02E",
+  "accent": "#F0B740",
+  "accent2": "#B67C17"
+ },
+ "title": "Who Pays for a Parent’s Funeral? What Families Should Know",
+ "description": "Usually the parent’s own money pays first. If there isn’t enough, family is often asked. See what a funeral costs split between brothers and sisters.",
+ "headline": "So nobody has to ask who’s paying",
+ "sub": "See what your family would be splitting.",
+ "alt": "Cartoon of a phone in a dark bedroom with one new message: So how are we splitting the funeral?",
+ "bill_heading": "Here’s what the chat would be splitting",
+ "button": "See what we’d be splitting",
+ "said": "the one about the family group chat that went quiet.",
+ "about": [
+  "Who pays for a funeral",
+  "Funeral costs",
+  "Final expense insurance"
+ ],
+ "sections": [
+  {
+   "type": "answer",
+   "heading": "Who pays for a parent’s funeral?",
+   "lead": "<b>Usually your parent’s own money pays first.</b> That means a plan they paid for ahead of time, money they set aside, or what they left behind. If that isn’t enough, the closest family is often asked.",
+   "yes": [
+    "What can pay first",
+    [
+     "A funeral plan already paid for",
+     "Money set aside for it",
+     "Life insurance",
+     "The money and property they left"
+    ]
+   ],
+   "no": [
+    "Who gets asked next",
+    [
+     "A husband or wife",
+     "Sons and daughters",
+     "Brothers and sisters"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "heading": "What does it cost to split a funeral?",
+   "lead": "A funeral with a viewing and burial has a national median cost of $8,300, before the cemetery. Here’s each person’s share.",
+   "rows": [
+    [
+     "Split 2 ways",
+     "$4,150",
+     100
+    ],
+    [
+     "Split 3 ways",
+     "$2,767",
+     66.7
+    ],
+    [
+     "Split 4 ways",
+     "$2,075",
+     50
+    ]
+   ]
+  }
+ ],
+ "fix": {
+  "heading": "Then the group chat can be what it should be",
+  "alt": "The brother and his two sisters hugging on the couch with the phone in hand"
+ },
+ "faq": [
+  [
+   "Do children have to pay for a parent’s funeral?",
+   "It depends on your state and on what you sign. Many families choose to pay because there isn’t enough money left. Read any funeral home contract before you sign it."
+  ],
+  [
+   "What if one of us can’t pay a share?",
+   "Talk about it early and be plain about what each person can do. You can also ask the funeral home for its price list and pick a simpler service."
+  ],
+  [
+   "What if nobody can pay?",
+   "Ask the funeral home about lower-cost choices, and ask your county what help it has. The rules are different from place to place."
+  ],
+  [
+   "Can one policy cover it so we don’t have to split it?",
+   "It can help. The money goes to the person your parent picks. How much it covers depends on the amount they choose and what the funeral costs."
+  ]
+ ],
+ "sources": "Sources: <a href=\"https://nolo.com/legal-encyclopedia/who-pays-for-funeral-costs.html\" target=\"_blank\" rel=\"noopener\">Nolo, who pays for funeral costs</a>. <a href=\"https://consumer.ftc.gov/articles/ftc-funeral-rule\" target=\"_blank\" rel=\"noopener\">Federal Trade Commission, the Funeral Rule</a>. National Funeral Directors Association, 2023 General Price List Study: national medians with a viewing, before cemetery costs. Checked December 29, 2026."
+}

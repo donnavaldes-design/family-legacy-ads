@@ -1,0 +1,105 @@
+{
+ "path": "the-one-they-call",
+ "order": 13,
+ "name": "The One They Call",
+ "tag": "the-one-they-call",
+ "colors": {
+  "ink": "#33222A",
+  "soft": "#5B5A62",
+  "slip": "#F4F4F1",
+  "paper": "#E8EDF0",
+  "dent": "#CDD4D9",
+  "cold": "#49667F",
+  "cold2": "#3E5468",
+  "warm": "#7A5226",
+  "warm2": "#5E3D1C",
+  "blue": "#2F7299",
+  "bluewash": "#E1EFF6",
+  "plum": "#6B2C39",
+  "gold": "#D9A02E",
+  "accent": "#F0B740",
+  "accent2": "#B67C17"
+ },
+ "title": "Can You Buy Life Insurance for a Parent? Yes, If They Agree",
+ "description": "Yes, but your parent has to know, agree and sign. See who can own it, who can pay, and how to help carry the cost of a funeral.",
+ "headline": "Every family has one. The one they call.",
+ "sub": "See what you’d be carrying, and how to make it lighter.",
+ "alt": "Cartoon of a worried daughter carrying a green couch up the stairs all by herself",
+ "bill_heading": "Here’s what the one they call would carry",
+ "button": "See what I’d be carrying",
+ "said": "the one about the daughter everybody calls.",
+ "about": [
+  "Life insurance for parents",
+  "Funeral costs",
+  "Final expense insurance"
+ ],
+ "sections": [
+  {
+   "type": "answer",
+   "heading": "Can you buy life insurance for a parent?",
+   "lead": "<b>Yes. Your parent has to know and agree.</b> They usually sign the application, and they answer the health questions themselves.",
+   "yes": [
+    "What you can often do",
+    [
+     "Help your parent pick a plan",
+     "Pay the monthly bill",
+     "Be the person who gets the money"
+    ]
+   ],
+   "no": [
+    "What you can’t do",
+    [
+     "Buy it in secret",
+     "Sign for your parent",
+     "Guess at the health answers"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "How do you get started?",
+   "lead": "You’re the one they call. Here’s the short list.",
+   "items": [
+    [
+     "Ask your parent",
+     "“I’d like to help with this now, so it’s easier later. Is that okay?”"
+    ],
+    [
+     "Pick an amount together",
+     "Start with the kind of funeral they’d want."
+    ],
+    [
+     "Decide who pays",
+     "It can be your parent, you, or a few of you together."
+    ],
+    [
+     "Get on the call together",
+     "The agent needs to hear from your parent too."
+    ]
+   ]
+  }
+ ],
+ "fix": {
+  "heading": "You can’t put it all down. You can make it lighter.",
+  "alt": "The daughter resting on the same couch with her head on her mom’s shoulder"
+ },
+ "faq": [
+  [
+   "Does my parent have to sign?",
+   "Yes. Your parent has to agree, and companies usually need them to sign the application."
+  ],
+  [
+   "Can brothers and sisters share the cost?",
+   "Yes. You can agree to split the monthly payment. Pick one person to make sure it gets paid on time."
+  ],
+  [
+   "Who gets the money?",
+   "The person named on the policy, called the beneficiary. The policy’s owner picks that person and can usually change it."
+  ],
+  [
+   "Is my mom or dad too old?",
+   "Many final expense plans take new people up to about age 80 or 85. Age, health and state decide which plans fit."
+  ]
+ ],
+ "sources": "Sources: <a href=\"https://newyorklife.com/articles/can-you-get-life-insurance-on-your-parents\" target=\"_blank\" rel=\"noopener\">New York Life, life insurance on your parents</a>. National Funeral Directors Association, 2023 General Price List Study: national medians with a viewing, before cemetery costs. Checked December 29, 2026."
+}

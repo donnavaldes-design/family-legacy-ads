@@ -1,0 +1,106 @@
+{
+ "path": "moms-purse",
+ "order": 15,
+ "name": "Mom’s Purse",
+ "tag": "moms-purse",
+ "colors": {
+  "ink": "#33222A",
+  "soft": "#5B5A62",
+  "slip": "#F4F4F1",
+  "paper": "#E8EDF0",
+  "dent": "#CDD4D9",
+  "cold": "#50687A",
+  "cold2": "#47596A",
+  "warm": "#7A5226",
+  "warm2": "#5E3D1C",
+  "blue": "#2F7299",
+  "bluewash": "#E1EFF6",
+  "plum": "#6B2C39",
+  "gold": "#CF9A22",
+  "accent": "#F0B740",
+  "accent2": "#B67C17"
+ },
+ "title": "How Much Does a Funeral Cost? Burial, Cremation and Extras",
+ "description": "About $8,300 with burial or $6,280 with cremation, before the cemetery. See what gets added, and what your own family would have left to pay.",
+ "headline": "The one thing Mom didn’t pack",
+ "sub": "She had everything in that purse. See what was missing.",
+ "alt": "Cartoon of a daughter and her husband at the kitchen table with Mom’s big gold purse and a very long bill",
+ "bill_heading": "Here’s what’s missing from the purse",
+ "button": "See what was missing",
+ "said": "the one about Mom’s purse.",
+ "about": [
+  "Funeral costs",
+  "Cemetery costs",
+  "Final expense insurance"
+ ],
+ "sections": [
+  {
+   "type": "bars",
+   "heading": "How much does a funeral cost?",
+   "lead": "A funeral with a viewing and burial has a national median cost of $8,300. With cremation, it’s $6,280. The cemetery plot, headstone and flowers are extra.",
+   "rows": [
+    [
+     "Funeral with cremation",
+     "$6,280",
+     75.7
+    ],
+    [
+     "Funeral with burial",
+     "$8,300",
+     100
+    ]
+   ],
+   "note": "These are national medians for the funeral home’s part. The cemetery can add thousands more, so the full bill can get near $15,000 in some places."
+  },
+  {
+   "type": "answer",
+   "heading": "What’s in the price, and what isn’t?",
+   "lead": "Two bills often show up. One is from the funeral home, and one is from the cemetery.",
+   "yes": [
+    "The funeral home’s bill",
+    [
+     "The staff and the building",
+     "Getting the body ready",
+     "The viewing and the service",
+     "The casket and the hearse"
+    ]
+   ],
+   "no": [
+    "Often extra",
+    [
+     "The cemetery plot",
+     "Opening and closing the grave",
+     "The headstone",
+     "Flowers and food"
+    ]
+   ]
+  }
+ ],
+ "fix": {
+  "heading": "The one thing worth adding",
+  "alt": "The daughter holding an envelope to her heart in warm light, Mom’s purse open on the table",
+  "text": [
+   "Final expense is a small kind of whole life insurance. You pay each month. When you pass away, it pays money to the person you pick, to help with the funeral.",
+   "Plans often run from $5,000 up to $50,000. Many have no medical exam, only health questions."
+  ]
+ },
+ "faq": [
+  [
+   "Why do funeral prices vary so much?",
+   "Prices depend on where you live, the funeral home and what you pick. Ask for the written price list, which they must give you when you visit."
+  ],
+  [
+   "Is cremation cheaper than burial?",
+   "Often, yes. The national median is $6,280 with a viewing and cremation, and $8,300 with a viewing and burial. Skipping the viewing can lower it more."
+  ],
+  [
+   "How can I keep the cost down?",
+   "Compare a few funeral homes, buy only what you want, and know that you can bring a casket from somewhere else."
+  ],
+  [
+   "How much coverage do I need?",
+   "Start with the funeral you’d want, add the cemetery, then take off what’s set aside. The quiz at the top does this math for you."
+  ]
+ ],
+ "sources": "Sources: <a href=\"https://consumer.ftc.gov/articles/ftc-funeral-rule\" target=\"_blank\" rel=\"noopener\">Federal Trade Commission, the Funeral Rule</a>. National Funeral Directors Association, 2023 General Price List Study: national medians with a viewing, before cemetery costs. Checked December 29, 2026."
+}

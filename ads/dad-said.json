@@ -1,0 +1,105 @@
+{
+ "path": "dad-said",
+ "order": 10,
+ "name": "Dad Said He Had It",
+ "tag": "dad-said-he-had-it",
+ "colors": {
+  "ink": "#33222A",
+  "soft": "#5B5A62",
+  "slip": "#F4F4F1",
+  "paper": "#E8EDF0",
+  "dent": "#CDD4D9",
+  "cold": "#49667F",
+  "cold2": "#3E5468",
+  "warm": "#7A5226",
+  "warm2": "#5E3D1C",
+  "blue": "#2F7299",
+  "bluewash": "#E1EFF6",
+  "plum": "#6B2C39",
+  "gold": "#D9A02E",
+  "accent": "#F0B740",
+  "accent2": "#B67C17"
+ },
+ "title": "Does Life Insurance End When You Leave Your Job?",
+ "description": "Usually, yes. Life insurance from work often stops when the job does. Some plans let you keep it if you ask in time. See how to check.",
+ "headline": "He really thought he had it",
+ "sub": "See what would be left if the plan from work is gone.",
+ "alt": "Cartoon of a daughter in the hallway getting bad news on the phone, holding a folded umbrella",
+ "bill_heading": "Here’s what’s left without it",
+ "button": "See what would be left",
+ "said": "the one about the dad who thought he had it.",
+ "about": [
+  "Life insurance through work",
+  "Converting group life insurance",
+  "Final expense insurance"
+ ],
+ "sections": [
+  {
+   "type": "answer",
+   "heading": "Does life insurance end when you leave your job?",
+   "lead": "<b>Usually, yes.</b> Life insurance from work often stops when the job stops. Some plans let you keep it if you ask in time, often within 31 days.",
+   "yes": [
+    "A plan from work",
+    [
+     "Often ends when you quit, retire or get laid off",
+     "You may have a short time to keep it",
+     "Keeping it can cost more"
+    ]
+   ],
+   "no": [
+    "A plan of your own",
+    [
+     "Doesn’t come from a job",
+     "Stays with you when you leave work",
+     "Lasts as long as you keep paying"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "How can you check if Dad still has it?",
+   "lead": "It takes a few phone calls. It’s better to know now.",
+   "items": [
+    [
+     "Find the papers",
+     "Look for a policy, a benefits letter or a pay stub."
+    ],
+    [
+     "Call his old job",
+     "Ask the benefits office if the life insurance ended, and when."
+    ],
+    [
+     "Ask about keeping it",
+     "If he just left, ask if he can turn it into his own policy and what the last day is."
+    ],
+    [
+     "Get it in writing",
+     "Ask for a letter that shows the amount and who gets the money."
+    ]
+   ]
+  }
+ ],
+ "fix": {
+  "heading": "He can have one that’s really his",
+  "alt": "The father placing a glowing gold acorn in his daughter’s hand on the porch, with her mom beside them"
+ },
+ "faq": [
+  [
+   "Can I keep my life insurance after I leave my job?",
+   "Some plans let you turn it into your own policy without new health questions. You often have about 31 days to ask, and rules differ by plan and state."
+  ],
+  [
+   "Does life insurance from work last after you retire?",
+   "Often not, or it drops to a smaller amount. Ask the benefits office what happens on your last day."
+  ],
+  [
+   "How do I find out if my dad has life insurance?",
+   "Ask him first. Then check his papers and bank statements for payments to an insurance company, and call his past jobs."
+  ],
+  [
+   "What if the 31 days have passed?",
+   "He can still apply for a new policy of his own. His age, health and state decide which plans he can get."
+  ]
+ ],
+ "sources": "Sources: <a href=\"https://insurance.maryland.gov/Consumer/Documents/publicnew/grouplifeterminationsjan2015.pdf\" target=\"_blank\" rel=\"noopener\">Maryland Insurance Administration, when group life insurance ends</a>. National Funeral Directors Association, 2023 General Price List Study: national medians with a viewing, before cemetery costs. Checked December 29, 2026."
+}

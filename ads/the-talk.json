@@ -1,0 +1,105 @@
+{
+ "path": "the-talk",
+ "order": 8,
+ "name": "The Talk",
+ "tag": "the-talk",
+ "colors": {
+  "ink": "#33222A",
+  "soft": "#5B5A62",
+  "slip": "#F4F4F1",
+  "paper": "#E8EDF0",
+  "dent": "#CDD4D9",
+  "cold": "#49667F",
+  "cold2": "#3E5468",
+  "warm": "#7A5226",
+  "warm2": "#5E3D1C",
+  "blue": "#2F7299",
+  "bluewash": "#E1EFF6",
+  "plum": "#6B2C39",
+  "gold": "#D9A02E",
+  "accent": "#F0B740",
+  "accent2": "#B67C17"
+ },
+ "title": "How to Talk to Your Parents About Funeral Plans",
+ "description": "Start small and ask, don’t tell. Here are words you can use, what to ask, and what to do if your mom or dad doesn’t want to talk about it.",
+ "headline": "She can ask her mom anything. Except this.",
+ "sub": "Start with one number. It makes the talk easier.",
+ "alt": "Cartoon of a daughter alone in her car in the rain, holding a big heavy stone in her lap",
+ "bill_heading": "Here’s the number to talk about",
+ "button": "Get the number to start with",
+ "said": "the one about the talk nobody wants to have.",
+ "about": [
+  "Talking to parents about funeral plans",
+  "End of life planning",
+  "Final expense insurance"
+ ],
+ "sections": [
+  {
+   "type": "steps",
+   "heading": "How do you talk to your parents about funeral plans?",
+   "lead": "<b>Pick a calm time, start small and ask what they want.</b> Your mom may be waiting for you to bring it up. Here are words you can use.",
+   "items": [
+    [
+     "Start with something small",
+     "“Mom, I saw a video. Can we look at this together?”"
+    ],
+    [
+     "Ask what they want",
+     "“Would you want a burial or a cremation?”"
+    ],
+    [
+     "Ask what’s already done",
+     "“Is there a policy or money set aside? Where are the papers?”"
+    ],
+    [
+     "Pick one next step",
+     "“Can we find out what it costs, so we both know?”"
+    ]
+   ]
+  },
+  {
+   "type": "answer",
+   "heading": "What should you say, and what should you skip?",
+   "lead": "It goes better when it’s about love and not about money.",
+   "yes": [
+    "Try this",
+    [
+     "“I want to do it the way you’d want.”",
+     "“You don’t have to decide today.”",
+     "“Can we write it down together?”"
+    ]
+   ],
+   "no": [
+    "Skip this",
+    [
+     "“We need to talk about when you die.”",
+     "“Who’s going to pay for this?”",
+     "Bringing it up in front of everyone"
+    ]
+   ]
+  }
+ ],
+ "fix": {
+  "heading": "The talk is shorter than the worry",
+  "alt": "The mother and daughter smiling and holding hands across the kitchen table"
+ },
+ "faq": [
+  [
+   "What if my mom won’t talk about it?",
+   "Let it go for the day and try again later. Ask one small question, like which song she would want. One answer is a start."
+  ],
+  [
+   "When is a good time to bring it up?",
+   "A quiet time with just the two of you. A car ride, a cup of coffee or a phone call can work well."
+  ],
+  [
+   "What should I ask my parents about their funeral?",
+   "Ask if they want burial or cremation, who they want in charge, whether anything is paid for, and where they keep the papers."
+  ],
+  [
+   "How much should be set aside for a funeral?",
+   "A funeral with a viewing and burial has a national median cost of $8,300. With cremation, it’s $6,280. The cemetery plot, headstone and flowers are extra."
+  ]
+ ],
+ "sources": "Sources: National Funeral Directors Association, 2023 General Price List Study: national medians with a viewing, before cemetery costs. Checked December 29, 2026."
+}
