@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script async src="/assets/pixel.js"></script>
+<script defer src="/assets/pixel.js"></script>
+<script defer src="/assets/ads/track.js"></script>
 <title>Paying for a Funeral With a Credit Card: What It Costs</title>
 <meta name="description" content="You can, but interest adds up. At 22% and $250 a month, an $8,300 funeral takes over 4 years to pay off. See the math and other ways to pay.">
 <link rel="canonical" href="https://startafamilylegacy.com/mailbox">
@@ -187,17 +188,17 @@ dialog::backdrop{background:rgba(24,18,14,.6)}
         <div class="step" data-s="name">
           <h2 tabindex="-1">What’s your name and ZIP code?</h2><p class="hint">Plans are different in every state.</p>
           <div class="gift"><img src="/assets/ads/family-legacy-binder.webp" width="300" height="388" alt="" loading="lazy"><p><b>Yours free with your quote</b>The Family Legacy Binder: a checklist of 30 papers your family will need, plus pages to fill in.</p></div>
-          <div class="f"><label for="first">Your first name</label><input id="first" autocomplete="given-name" maxlength="60" enterkeyhint="next"></div>
-          <div class="f"><label for="zip">ZIP code</label><input id="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5"></div>
+          <div class="f"><label for="first">Your first name</label><input class="hyros-ignore" id="first" autocomplete="given-name" maxlength="60" enterkeyhint="next"></div>
+          <div class="f"><label for="zip">ZIP code</label><input class="hyros-ignore" id="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5"></div>
           <p class="err" id="nerr" role="alert"></p>
           <button class="btn" type="button" id="next" style="margin-top:18px">Next</button>
         </div>
         <div class="step" data-s="contact">
           <h2 tabindex="-1" id="ch"></h2>
           <p class="hint">A licensed agent will call with real prices. You decide from there.</p>
-          <div class="f"><label for="phone">Mobile phone</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel"></div>
-          <div class="f"><label for="email">Email (optional)</label><input id="email" type="email" autocomplete="email"></div>
-          <label class="consent"><input type="checkbox" id="consent"><span id="ctext">Yes, Family Legacy On Demand and its licensed agents may call and text me about life insurance at the number I entered, including with an automated system. Consent is not a condition of purchase. Message and data rates may apply. Message frequency varies. Reply STOP to opt out. See our SMS Terms and Privacy Policy at familylegacyondemand.com.</span></label>
+          <div class="f"><label for="phone">Mobile phone</label><input class="hyros-ignore" id="phone" type="tel" inputmode="tel" autocomplete="tel"></div>
+          <div class="f"><label for="email">Email (optional)</label><input class="hyros-ignore" id="email" type="email" autocomplete="email"></div>
+          <label class="consent"><input class="hyros-ignore" type="checkbox" id="consent"><span id="ctext">Yes, Family Legacy On Demand and its licensed agents may call and text me about life insurance at the number I entered, including with an automated system. Consent is not a condition of purchase. Message and data rates may apply. Message frequency varies. Reply STOP to opt out. See our SMS Terms and Privacy Policy at familylegacyondemand.com.</span></label>
           <p class="err" id="ferr" role="alert"></p>
           <button class="btn" type="submit" id="go">Get my free quote</button>
           <p class="fine"><b>On the next screen:</b> your free binder to download, your family’s bill, and 5 questions to ask any agent.</p>
