@@ -1,0 +1,100 @@
+{
+ "path": "mailbox",
+ "order": 9,
+ "name": "The Mailbox",
+ "tag": "the-mailbox",
+ "colors": {
+  "ink": "#2B211C",
+  "soft": "#655A50",
+  "slip": "#F7F1E6",
+  "paper": "#EFEAE1",
+  "dent": "#D8CFC2",
+  "cold": "#4C617C",
+  "cold2": "#45536A",
+  "warm": "#7A5226",
+  "warm2": "#5E3D1C",
+  "blue": "#2F7299",
+  "bluewash": "#E1EFF6",
+  "plum": "#6B2C39",
+  "gold": "#D9A02E",
+  "accent": "#F0B740",
+  "accent2": "#B67C17"
+ },
+ "title": "Paying for a Funeral With a Credit Card: What It Costs",
+ "description": "You can, but interest adds up. At 22% and $250 a month, an $8,300 funeral takes over 4 years to pay off. See the math and other ways to pay.",
+ "headline": "So the mailbox can just be a mailbox",
+ "sub": "See what a funeral could leave in yours.",
+ "alt": "Felt cartoon of a woman at her mailbox as envelopes spill out onto the grass",
+ "bill_heading": "Here’s what could land in the mailbox",
+ "button": "See what could show up",
+ "said": "the one about the bill that kept coming in the mail.",
+ "about": [
+  "Paying for a funeral with a credit card",
+  "Funeral costs",
+  "Final expense insurance"
+ ],
+ "sections": [
+  {
+   "type": "bars",
+   "heading": "Can you pay for a funeral with a credit card?",
+   "lead": "<b>Often, yes. But the bill can follow you for years.</b> Here’s an example: $8,300 on a card at 22% interest, paying $250 every month. It takes about 4 years and 4 months.",
+   "rows": [
+    [
+     "The funeral",
+     "$8,300",
+     64.3
+    ],
+    [
+     "What you’d pay in all",
+     "$12,910",
+     100
+    ]
+   ],
+   "note": "About $4,610 of that is interest. This is only an example. Your card’s rate and payment will be different."
+  },
+  {
+   "type": "answer",
+   "heading": "What are the other ways to pay?",
+   "lead": "Before you reach for a card, check what’s already there.",
+   "yes": [
+    "Look for these first",
+    [
+     "A life insurance policy",
+     "A funeral plan already paid for",
+     "Money left in a bank account"
+    ]
+   ],
+   "no": [
+    "Ask about these before a card",
+    [
+     "A simpler service",
+     "A payment plan at the funeral home",
+     "Help from your county"
+    ]
+   ]
+  }
+ ],
+ "fix": {
+  "heading": "Her mom would have hated that bill",
+  "alt": "The same woman smiling at a postcard by her empty mailbox, a gold acorn on top"
+ },
+ "faq": [
+  [
+   "Is it a bad idea to put a funeral on a credit card?",
+   "It can cost a lot more if you can’t pay it off soon. If you have to use one, ask about the rate first and pay more than the minimum when you can."
+  ],
+  [
+   "Do funeral homes take payments over time?",
+   "Some do and some don’t. Ask before you sign, and ask if there is interest or a fee."
+  ],
+  [
+   "Can I ask for a lower price?",
+   "You can ask for the written price list, compare funeral homes and buy only what you want."
+  ],
+  [
+   "Will life insurance pay in time?",
+   "It depends on the company and the paperwork. Ask how long a claim usually takes, and ask the funeral home if it will wait."
+  ]
+ ],
+ "sources": "Sources: <a href=\"https://consumer.ftc.gov/articles/ftc-funeral-rule\" target=\"_blank\" rel=\"noopener\">Federal Trade Commission, the Funeral Rule</a>. National Funeral Directors Association, 2023 General Price List Study: national medians with a viewing, before cemetery costs. Card example: 22% yearly rate, charged monthly, with a $250 payment each month and no new charges. Checked December 29, 2026."
+}

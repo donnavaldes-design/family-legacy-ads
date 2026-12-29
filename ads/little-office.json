@@ -1,0 +1,105 @@
+{
+ "path": "little-office",
+ "order": 5,
+ "name": "The Little Office",
+ "tag": "the-little-office",
+ "colors": {
+  "ink": "#2B211C",
+  "soft": "#655A50",
+  "slip": "#F6F1E4",
+  "paper": "#EFEAE1",
+  "dent": "#D8CFC2",
+  "cold": "#566777",
+  "cold2": "#5C5F68",
+  "warm": "#7A5226",
+  "warm2": "#5E3D1C",
+  "blue": "#2F7299",
+  "bluewash": "#E1EFF6",
+  "plum": "#6B2C39",
+  "gold": "#D9A02E",
+  "accent": "#F0B740",
+  "accent2": "#B67C17"
+ },
+ "title": "How Do Families Pay for a Funeral? 6 Common Ways",
+ "description": "Savings, life insurance, a prepaid plan, the money left behind, a payment plan or a card. See how each one works and what a funeral costs.",
+ "headline": "The worst day of his life came with a bill",
+ "sub": "See what that bill could look like for your family.",
+ "alt": "Clay cartoon of a grown son sitting in a giant chair at a funeral home desk, feet off the floor, a bill in front of him",
+ "bill_heading": "Here’s the bill on the desk",
+ "button": "See what the bill could be",
+ "said": "the one about the son in the little office.",
+ "about": [
+  "Paying for a funeral",
+  "Funeral costs",
+  "Final expense insurance"
+ ],
+ "sections": [
+  {
+   "type": "answer",
+   "heading": "How do families pay for a funeral?",
+   "lead": "<b>Most use a mix.</b> Some of it may be ready before that day. The rest has to be found while everyone is hurting.",
+   "yes": [
+    "Set up ahead of time",
+    [
+     "Life insurance",
+     "Money set aside for it",
+     "A plan already paid for at a funeral home"
+    ]
+   ],
+   "no": [
+    "Found that same week",
+    [
+     "The family’s own savings",
+     "A credit card or loan",
+     "A payment plan, if the funeral home has one"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "What can you ask in that office?",
+   "lead": "Federal rules give you rights at the funeral home, even on a hard day.",
+   "items": [
+    [
+     "Ask for the price list",
+     "They must give you a written list with the price of each item when you visit."
+    ],
+    [
+     "Ask for prices by phone",
+     "They must tell you, and you don’t have to give your name first."
+    ],
+    [
+     "Buy only what you want",
+     "You don’t have to take a package."
+    ],
+    [
+     "Bring your own casket",
+     "They can’t turn it away or charge you a fee for using it."
+    ]
+   ]
+  }
+ ],
+ "fix": {
+  "heading": "His dad could have given him an answer",
+  "alt": "The son at the same desk in warm light, holding a gold acorn next to a picture of his dad"
+ },
+ "faq": [
+  [
+   "Do you have to pay for a funeral up front?",
+   "Many funeral homes want to be paid before or on the day of the service. Ask what they need and when, and whether they will wait for an insurance payment."
+  ],
+  [
+   "Can life insurance pay the funeral home?",
+   "The money goes to the person named on the policy, who can use it for the funeral. Some funeral homes will take payment straight from the policy. Ask first."
+  ],
+  [
+   "How much does a funeral cost?",
+   "A funeral with a viewing and burial has a national median cost of $8,300. With cremation, it’s $6,280. The cemetery plot, headstone and flowers are extra."
+  ],
+  [
+   "Can I pick a cheaper funeral?",
+   "Yes. You can ask for the price of each item and buy only what you want. Cremation or a simpler service often costs less."
+  ]
+ ],
+ "sources": "Sources: <a href=\"https://consumer.ftc.gov/articles/ftc-funeral-rule\" target=\"_blank\" rel=\"noopener\">Federal Trade Commission, the Funeral Rule</a>. National Funeral Directors Association, 2023 General Price List Study: national medians with a viewing, before cemetery costs. Checked December 29, 2026."
+}

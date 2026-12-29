@@ -1,0 +1,99 @@
+{
+ "path": "got-the-check",
+ "order": 7,
+ "name": "He Always Got the Check",
+ "tag": "he-always-got-the-check",
+ "colors": {
+  "ink": "#33222A",
+  "soft": "#5B5A62",
+  "slip": "#F4F4F1",
+  "paper": "#E8EDF0",
+  "dent": "#CDD4D9",
+  "cold": "#49667F",
+  "cold2": "#3E5468",
+  "warm": "#7A5226",
+  "warm2": "#5E3D1C",
+  "blue": "#2F7299",
+  "bluewash": "#E1EFF6",
+  "plum": "#6B2C39",
+  "gold": "#D9A02E",
+  "accent": "#F0B740",
+  "accent2": "#B67C17"
+ },
+ "title": "Who Pays for a Funeral When Dad Always Paid?",
+ "description": "If nothing is set aside, the bill often falls to the family. See what a funeral costs and how someone can still pick up their own check.",
+ "headline": "He got the check one last time",
+ "sub": "See what the last check could be.",
+ "alt": "Cartoon of a family at a diner table with a long bill and an empty seat where Dad’s jacket hangs",
+ "bill_heading": "Here’s the check on the table",
+ "button": "See what the check could be",
+ "said": "the one about the dad who always got the check.",
+ "about": [
+  "Who pays for a funeral",
+  "Funeral costs",
+  "Final expense insurance"
+ ],
+ "sections": [
+  {
+   "type": "answer",
+   "heading": "Who pays for a funeral?",
+   "lead": "<b>The person who passed away does, if they left a way to.</b> That could be life insurance, savings or a paid-up plan. If not, the bill often lands with the people at the table.",
+   "yes": [
+    "When he planned for it",
+    [
+     "The person he picked gets the money",
+     "It can go toward the funeral",
+     "The family isn’t passing a bill around"
+    ]
+   ],
+   "no": [
+    "When he meant to",
+    [
+     "Someone puts it on a card",
+     "Someone empties their savings",
+     "Someone says “I’ll get it” and can’t afford to"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "heading": "How big is the last check?",
+   "lead": "A funeral with a viewing and burial has a national median cost of $8,300. With cremation, it’s $6,280. The cemetery plot, headstone and flowers are extra.",
+   "rows": [
+    [
+     "Funeral with cremation",
+     "$6,280",
+     75.7
+    ],
+    [
+     "Funeral with burial",
+     "$8,300",
+     100
+    ]
+   ]
+  }
+ ],
+ "fix": {
+  "heading": "He’s still here. So he still has time.",
+  "alt": "The family laughing at the same diner table with Dad’s hand on the check"
+ },
+ "faq": [
+  [
+   "How do I bring this up with my dad?",
+   "Keep it simple. Try, “You always take care of us. Can we look at this one together?” Then let him decide."
+  ],
+  [
+   "Can my dad still get covered at his age?",
+   "Many final expense plans take new people up to about age 80 or 85. His age, health and state decide which ones."
+  ],
+  [
+   "Can I pay for my dad’s policy?",
+   "Often, yes. He has to know about it, agree and sign the forms."
+  ],
+  [
+   "Does Social Security pay for a funeral?",
+   "No. It may send one payment of $255, and only to a husband, a wife or certain children."
+  ]
+ ],
+ "sources": "Sources: <a href=\"https://nolo.com/legal-encyclopedia/who-pays-for-funeral-costs.html\" target=\"_blank\" rel=\"noopener\">Nolo, who pays for funeral costs</a>. <a href=\"https://newyorklife.com/articles/can-you-get-life-insurance-on-your-parents\" target=\"_blank\" rel=\"noopener\">New York Life, life insurance on your parents</a>. National Funeral Directors Association, 2023 General Price List Study: national medians with a viewing, before cemetery costs. Checked December 29, 2026."
+}

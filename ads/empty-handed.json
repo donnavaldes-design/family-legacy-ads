@@ -1,0 +1,113 @@
+{
+ "path": "empty-handed",
+ "order": 11,
+ "name": "Never Empty-Handed",
+ "tag": "never-empty-handed",
+ "colors": {
+  "ink": "#2B211C",
+  "soft": "#655A50",
+  "slip": "#F8F0E2",
+  "paper": "#F0E4D0",
+  "dent": "#D8CFC2",
+  "cold": "#6B4328",
+  "cold2": "#4E301B",
+  "warm": "#80551F",
+  "warm2": "#5E3D16",
+  "blue": "#2F7299",
+  "bluewash": "#E1EFF6",
+  "plum": "#6B2C39",
+  "gold": "#D9A02E",
+  "accent": "#F0B740",
+  "accent2": "#B67C17"
+ },
+ "title": "What Is Final Expense Insurance? A Plain Answer",
+ "description": "A small whole life policy that pays the person you pick, to help with a funeral. See how it works, who it’s for and what to ask before you buy.",
+ "headline": "She never came with empty hands",
+ "sub": "See what it would take to leave a little something.",
+ "alt": "Felt cartoon of a grandmother at the front door with her arms full of food and gifts as two grandkids run to her",
+ "bill_heading": "Here’s what she’d never want to leave",
+ "button": "See what it would take",
+ "said": "the one about the grandma who never came with empty hands.",
+ "about": [
+  "Final expense insurance",
+  "Burial insurance",
+  "Funeral costs"
+ ],
+ "sections": [
+  {
+   "type": "answer",
+   "heading": "What is final expense insurance?",
+   "lead": "<b>It’s a small kind of life insurance.</b> You pay each month. When you pass away, it pays money to the person you pick, to help with the funeral. Some people call it burial insurance or funeral insurance.",
+   "yes": [
+    "What it can help with",
+    [
+     "The funeral or cremation",
+     "The cemetery and the headstone",
+     "Last bills",
+     "A little something for the family"
+    ]
+   ],
+   "no": [
+    "What it doesn’t do",
+    [
+     "It isn’t a savings account",
+     "It may not cover every cost",
+     "It stops if the payments stop"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "How does it work?",
+   "lead": "There are four parts, and the agent can go through each one with you.",
+   "items": [
+    [
+     "You pick an amount",
+     "Enough for the funeral you’d want, at a payment you can keep up."
+    ],
+    [
+     "You answer some questions",
+     "Many plans ask about health. Most have no medical exam."
+    ],
+    [
+     "You pick a person",
+     "They get the money and decide how to use it."
+    ],
+    [
+     "You keep paying",
+     "The plan stays in place as long as the payments are made."
+    ]
+   ]
+  }
+ ],
+ "fix": {
+  "heading": "One last time, she put a little something in your hand",
+  "alt": "The grandmother leaning down to press a gold acorn into her granddaughter’s hand",
+  "text": [
+   "The last thing to show up from her could be a bill. That was never her.",
+   "A small plan means money for the person she picks, to help with the funeral."
+  ]
+ },
+ "faq": [
+  [
+   "Who is final expense insurance for?",
+   "Mostly people from about 50 to 85 who want help with funeral costs and don’t need a large policy."
+  ],
+  [
+   "Is burial insurance the same as final expense insurance?",
+   "Yes, people use both names for the same kind of small whole life policy. The money doesn’t have to be used for a burial."
+  ],
+  [
+   "Does the money have to go to a funeral?",
+   "No. The person you pick gets the money and can use it for the funeral or anything else."
+  ],
+  [
+   "How much does a funeral cost?",
+   "A funeral with a viewing and burial has a national median cost of $8,300. With cremation, it’s $6,280. The cemetery plot, headstone and flowers are extra."
+  ]
+ ],
+ "common_skip": [
+  "What is final expense insurance?"
+ ],
+ "sources": "Sources: National Funeral Directors Association, 2023 General Price List Study: national medians with a viewing, before cemetery costs. Checked December 29, 2026."
+}
