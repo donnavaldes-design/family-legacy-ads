@@ -264,16 +264,18 @@ dialog::backdrop{background:rgba(24,18,14,.6)}
 (function(){
 const AD={"slug": "the-talk", "name": "The Talk", "said": "the one about the talk nobody wants to have."};
 const URL_='https://pgjhqruckulycmicghnl.supabase.co',KEY='sb_publishable_-5zFDg6fjlP_Q4ELZHAL7w_Cy5UH4AN',$=id=>document.getElementById(id);
+// Visitors from YouTube arrive with ?ad=yt-<page>. They count under that name, apart from this page's Meta ad. Any other value is ignored.
+const qa=(new URLSearchParams(location.search).get('ad')||'').toLowerCase(),TAG=/^yt-[a-z0-9-]{1,56}$/.test(qa)?qa:AD.slug;
 // Preview addresses never save a lead, book a call or alert an agent.
 const PREVIEW=/(\.vercel\.app|^localhost|^127\.0\.0\.1)$/.test(location.hostname);$('pv').hidden=!PREVIEW;
 const SAMPLE={first_name:'Sample',phone:'(555) 555-0123',photo_url:''};
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rpc=(fn,b)=>PREVIEW?Promise.resolve(fn==='save_lead'?{token:'preview',handle:'preview'}:fn==='agent_public_profile'?[SAMPLE]:null):fetch(URL_+'/rest/v1/rpc/'+fn,{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+KEY,'Content-Type':'application/json'},body:JSON.stringify(b)}).then(r=>r.ok?r.json().catch(()=>null):null).catch(()=>null);
 let SID;try{SID=localStorage.getItem('flod_sid');if(!SID){SID=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('flod_sid',SID)}}catch(e){SID=Math.random().toString(36).slice(2)}
-const track=(ev,x)=>rpc('track_event',{p_session:SID,p_handle:'',p_event:ev,p_props:{funnel:'final_expense',ad:AD.slug,...x}});
+const track=(ev,x)=>rpc('track_event',{p_session:SID,p_handle:'',p_event:ev,p_props:{funnel:'final_expense',ad:TAG,...x}});
 // Meta gets the event name only, never an answer.
 const meta=ev=>{try{if(window.fbq)window.fbq('track',ev,{content_name:'Final expense'})}catch(e){}};
-const utm={ad:AD.slug};new URLSearchParams(location.search).forEach((v,k)=>{if(/^(utm_|fbclid|gclid)/.test(k))utm[k]=v.slice(0,120)});
+const utm={ad:TAG};new URLSearchParams(location.search).forEach((v,k)=>{if(/^(utm_|fbclid|gclid)/.test(k))utm[k]=v.slice(0,120)});
 track('PageView');
 
 /* Questions. "who" sets how the rest are worded. */
