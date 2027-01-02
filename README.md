@@ -27,6 +27,10 @@ Picture sizes: `<tag>.webp` 1400x1045, `-sm` 800x597, `-after` 1200x896, `-after
 - **`assets/ads/track.js` and the `hyros-ignore` class on every form field.** Without that class, Hyros reads what people type before they agree to anything. Give it to any new field too.
 - **The consent wording** next to the checkbox, and "Ad for life insurance" at the top.
 
+## Visitors from YouTube
+
+The Shorts show `startafamilylegacy.com/yt/<page>`. The main site sends that to `/<page>?ad=yt-<page>`, and the Back Office counts those visits and leads as `yt-<page>` instead of the page's Meta ad. The page ignores any other `ad` value.
+
 ## Rules for the words
 
 - Say it is life insurance. Don't suggest it is a government benefit, and don't use government seals.
